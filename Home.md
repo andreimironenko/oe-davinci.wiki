@@ -5,8 +5,15 @@ Unfortunately after Arago has migrated to Yocto project TI has dropped support o
 
 I know that there is a work in progress for getting kernel baseport to the mainstream linux but I can see some technical difficulties in this way. For example, getting up to date firmware for video cores and DSP. Although this is quite possible it might take significant amount of time. Therefore this project might help you to get immediately the linux distribution (although with a bit out of date 2.6.3X kernel) for the product based on TI Davinci family.
 
+OpenEmbedded uses a task automation tool called BitBake to organize and execute tasks. Tasks include downloading, configuring, compiling, and packaging software, as well as dependency handling. The OpenEmbedded repository consists of a large collection of BitBake files (called “recipes”) that ultimately provide the instructions needed to build a cross-compilation toolchain, a Linux kernel, and a root filesystem image. OpenEmbedded is developed with Python, but only in rare cases you would need knowledge of Python. To write recipes and tasks you would only need some basic knowledge of the shell script, as they have bash-like syntacs. Arago distribution which 
+
 # Acknowledgement and Credits
 * Texas Instrument for developing and releasing initial version of Arago OE project;
 * Texas Instrument for excellent support of open source community;
 * Hanover Displays Ltd for letting publish my work on Arago OE for Davinci;
+
+# Supported machines
+* [[Z3 DM8148]]
+* [[Mistral DM8148 EVM]] will be available soon;
+* [[DM365 EVM]] will be available soon;
 
