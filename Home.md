@@ -24,10 +24,11 @@ OpenEmbedded uses a task automation tool called BitBake to organize and execute 
 This version of the Arago/Angstrom only runs on Ubuntu 12.04. The ISO image of the Ubuntu server can be found [http://releases.ubuntu.com/12.04/ here]. Reserve at least 100GB for the single build.
 
 Update Ubuntu
+```
+  $ sudo apt-get update
 
- `$ sudo apt-get update`
-
- `$ sudo apt-get upgrade`
+  $ sudo apt-get upgrade
+```
 
 Install the following packages:
 
