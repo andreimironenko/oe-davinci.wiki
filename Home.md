@@ -31,9 +31,9 @@ Update Ubuntu
 
 Install the following packages:
 
-`$ sudo apt-get install git-core`
+`sudo apt-get install git-core
 
-`$ sudo apt-get install mtd-utils`
+ sudo apt-get install mtd-utils`
 
 `$ sudo apt-get install u-boot-tools`
 
