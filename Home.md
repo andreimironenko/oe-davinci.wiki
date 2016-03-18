@@ -25,10 +25,8 @@ This version of the Arago/Angstrom only runs on Ubuntu 12.04. The ISO image of t
 
 Update Ubuntu
 
- `sudo apt-get update`
- `sudo apt-get upgrade`
-
-
+ `$ sudo apt-get update
+  $ sudo apt-get upgrade`
 
 The following packages need to be installed:
 
