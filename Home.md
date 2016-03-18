@@ -55,6 +55,24 @@ sudo apt-get install texlive-latex-recommended
 sudo apt-get install texlive-latex-extra
 ```
 
+Clone oe-davinci project
+```
+git clone git://github.com/andreimironenko/oe-davinci.git
+```
+
+Make symlinks for bb-get tool and URLs configurations
+```
+cd oe-davinci
+ln -sf utils/bb-get.sh bb-get.s
+ln -sf utils/devurls.conf
+ln -sf utils/oedevurls.conf
+ln -sf utils/oeurls.conf
+ln -sf utils/producturls.conf
+```
+
+Installation of the build system might take some significant amount of time, it very much depends on the Internet connection speed. Reserve at least 30-40 minutes for this.
+
+```
 
 
 
