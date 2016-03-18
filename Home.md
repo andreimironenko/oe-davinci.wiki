@@ -25,58 +25,35 @@ This version of the Arago/Angstrom only runs on Ubuntu 12.04. The ISO image of t
 
 Update Ubuntu
 ```
-  $ sudo apt-get update
-
-  $ sudo apt-get upgrade
+  sudo apt-get update
+  sudo apt-get upgrade
 ```
 
 Install the following packages:
-
-`sudo apt-get install git-core
-
- sudo apt-get install mtd-utils`
-
-`$ sudo apt-get install u-boot-tools`
-
-`$ sudo apt-get install quilt`
-
-`$ sudo apt-get install autotools-dev`
-
-`$ sudo apt-get install autoconf`
-
-`$ sudo apt-get install libtool`
-
-`$ sudo apt-get install fakeroot`
-
-`$ sudo apt-get install texi2html`
-
-`$ sudo apt-get install cvs`
-
-`$ sudo apt-get install subversion`
-
-`$ sudo apt-get install gawk`
-
-`$ sudo apt-get install chrpath`
-
-`$ sudo apt-get install openjdk-7-jdk:i386`
-
-`$ sudo apt-get install gcc-4.6-base:i386`
-
-`$ sudo apt-get install libc6:i386`
-
-`$ sudo apt-get install mtd-utils`
-
-`$ sudo apt-get install liblatex-driver-perl`
-
-`$ sudo apt-get install texlive-full`
-
-`$ sudo apt-get install texlive-fonts-recommended`
-
-`$ sudo apt-get install texlive-latex-recommended`
-
-`$ sudo apt-get install texlive-latex-extra`
-
-
+```
+sudo apt-get install git-core
+sudo apt-get install mtd-utils
+sudo apt-get install u-boot-tools
+sudo apt-get install quilt
+sudo apt-get install autotools-dev
+sudo apt-get install autoconf
+sudo apt-get install libtool
+sudo apt-get install fakeroot
+sudo apt-get install texi2html
+sudo apt-get install cvs
+sudo apt-get install subversion
+sudo apt-get install gawk
+sudo apt-get install chrpath
+sudo apt-get install openjdk-7-jdk:i386
+sudo apt-get install gcc-4.6-base:i386
+sudo apt-get install libc6:i386
+sudo apt-get install mtd-utils	
+sudo apt-get install liblatex-driver-perl
+sudo apt-get install texlive-full
+sudo apt-get install texlive-fonts-recommended
+sudo apt-get install texlive-latex-recommended
+sudo apt-get install texlive-latex-extra
+```
 
 
 
