@@ -71,18 +71,25 @@ ln -sf utils/producturls.conf
 ```
 
 Installation of the build system might take some significant amount of time, it very much depends on the Internet connection speed. Reserve at least 30-40 minutes for this.
-First you must get the latest product release, the list of available products can be found in producturls.conf. At the moment the only available product is the console based gstreamer video player - '''gstplayer'''.
+First you must get the latest product release, the list of available products can be found in producturls.conf. At the moment the only available product is the console based gstreamer video player - **gstplayer**.
 To read the available releases run this command:
 
 ```
 git ls-remote git://github.com/andreimironenko/gstplayer.git  
 ```
 It will show some available releases. In my case the latest one is r04, so to get all software for this release
-'''
+```
 bb-get install -r r04 gstplayer
-'''
-As I mentioned before it will take sometime. After it has been installed you can start a build
-
+```
+As I mentioned before it will take sometime. After it has been installed you can start a build but at first set up the environment by sourcing arago/setenv script:
+```
+source arago/setenv
+```
+start the build
+```
+bb -p gstplayer -m dm814x-z3
+```
+where -p defines a product and -m machine. In this case I'm build gstplayer product for DM8148 Z3 board.
 
 
 
