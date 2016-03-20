@@ -45,7 +45,8 @@ sudo apt-get install subversion
 sudo apt-get install gawk
 sudo apt-get install chrpath
 sudo apt-get install openjdk-7-jdk:i386
-sudo apt-get install gcc-4.6-base:i386
+sudo apt-get install gcc-4.6
+sudo apt-get install g++-4.6
 sudo apt-get install libc6:i386
 sudo apt-get install mtd-utils	
 sudo apt-get install liblatex-driver-perl
@@ -87,9 +88,9 @@ source arago/setenv
 ```
 start the build
 ```
-bb -p gstplayer -m dm814x-z3
+bb -r -p gstplayer -m dm814x-z3
 ```
-where -p defines a product and -m machine. In this case I'm build gstplayer product for DM8148 Z3 board.
+where -r indicates that this is a release build, -p defines a product and -m machine. In this case I'm build gstplayer product for DM8148 Z3 board.
 
 
 
