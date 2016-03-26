@@ -84,7 +84,11 @@ It will show some available releases. In my case the latest one is r04, so to ge
 ```
 bb-get install -r r04 gstplayer
 ```
-As I mentioned before it will take sometime. After it has been installed you can start a build but at first set up the environment by sourcing arago/setenv script:
+As I mentioned before it will take sometime. 
+
+
+# Build a product
+After the installation has completed we can start a build. First step is set up the environment by sourcing arago/setenv script:
 ```
 source arago/setenv
 ```
@@ -92,8 +96,4 @@ start the build
 ```
 bb -r -p gstplayer -m dm814x-z3
 ```
-where -r indicates that this is a release build, -p defines a product and -m machine. In this case I'm build gstplayer product for DM8148 Z3 board.
-
-
-
-# Build a product
+where **-r** indicates that this is a release build, **-p** defines a product, **-m** machine. In this case I'm building **gstplayer** product for **dm814x-z3** machine.
