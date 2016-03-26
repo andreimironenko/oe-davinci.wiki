@@ -82,7 +82,7 @@ As I mentioned before it will take sometime.
 
 
 # Build a product
-After the installation has completed we can start a build. First step is set up the environment by sourcing arago/setenv script:
+After the installation has completed we can start a build. First step is setting up the environment by sourcing arago/setenv script:
 ```
 source arago/setenv
 ```
