@@ -14,12 +14,6 @@ OpenEmbedded uses a task automation tool called BitBake to organize and execute 
 * Texas Instrument for excellent support of open source community;
 * Hanover Displays Ltd for letting publish my work on Arago OE for Davinci;
 
-# Supported machines
-* [[Z3 DM8148]]
-* [[Mistral DM8148 EVM]] will be available soon;
-* [[DM365 EVM]] will be available soon;
-
-
 
 # Installation
 
@@ -97,3 +91,10 @@ start the build
 bb -r -p gstplayer -m dm814x-z3
 ```
 where **-r** indicates that this is a release build, **-p** defines a product, **-m** machine. In this case I'm building **gstplayer** product for **dm814x-z3** machine.
+
+
+# Supported machines
+* [[Z3 DM8148]]
+* [[Mistral DM8148 EVM]] will be available soon;
+* [[DM365 EVM]] will be available soon;
+
