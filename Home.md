@@ -98,3 +98,16 @@ where **-r** indicates that this is a release build, **-p** defines a product, *
 * [[Mistral DM8148 EVM]] will be available soon;
 * [[DM365 EVM]] will be available soon;
 
+
+# Useful links
+[Gstreamer plugins for DM814x](http://processors.wiki.ti.com/index.php/DM81xx_Gstreamer_Plugin#Download)
+[VIC code mapping incorrectly in hdmi.c ](http://e2e.ti.com/support/dsp/davinci_digital_media_processors/f/716/p/213836/755831.aspx)
+[TI Software Download](http://software-dl.ti.com/dsps/dsps_public_sw/sdo_sb/targetcontent/index.html)
+[DM814X HOME Page](http://www.ti.com/product/tms320dm8148?DCMP=D_DSPS_General&CMP=KNC-GoogleTI&247SEM)
+[TI OpenMAX explained](http://processors.wiki.ti.com/index.php/OMX_EZSDK_Examples)
+[Instructions how to create RAMFS image](http://processors.wiki.ti.com/index.php/Creating_a_RAMDISK)
+[U-Boot parameters](http://processors.wiki.ti.com/index.php?title=Booting_Linux_kernel_using_U-Boot)
+[EZSDK Memory Map](http://processors.wiki.ti.com/index.php/EZSDK_Memory_Map)
+[Gstreamer pipeline examples for DM814x and DM816x](https://www.ridgerun.com/developer/wiki/index.php/Gstreamer_pipelines_for_DM816x_and_DM814x#Decoding:_Video_.28H264.29_.2B_Audio_.28AAC.29_1080.4030fps)
+
+
