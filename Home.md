@@ -95,7 +95,7 @@ where **-r** indicates that this is a release build, **-p** defines a product, *
 
 # Making loadable image and other exports
 After build completion, OpenEmbedded creates (it can also create by default ext2, ext3 images) root file system tarball. From this tarball we can generate different images for different targets. For example the only storage available on Z3 module is row NAND flash, DM8148 EVM has got both NAND and SD card. So for Z3 build we need to create UBIFS image and for EVM ext3 image which can be written on SD card.
-The script.sh does it for you and put the images into /opt/exports/oeadmin folder. To get files generated and exported perform these steps
+The makerelease.sh does it for you and put the images into /opt/exports/oeadmin folder. To get files generated and exported perform these steps
 
 ```
 cd arago-tmp/gstplayer/rel/deploy/eglibc/images/dm814x-z3/scripts
