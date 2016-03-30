@@ -1,5 +1,3 @@
-# DRAFT! It's not completed yet!
-
 # Introduction and aim of the project
 
 TI DM36X/DM81XX are very powerful video SOCs. Both processors have got ARM core, video cores and a DSP. Initially these processors were supported in TI Arago (Angstrom based) OE(Open Embedded) distribution.
