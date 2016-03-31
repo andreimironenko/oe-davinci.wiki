@@ -103,7 +103,6 @@ Please refer for the machine specific section for details.
 
 ## Supported machines
 * [[Z3 DM8148]]
-* [[Mistral DM8148 EVM]] will be available soon;
 * [[DM365 EVM]] will be available soon;
 
 
@@ -128,3 +127,6 @@ Please refer for the machine specific section for details.
 [Gstreamer pipeline examples for DM814x and DM816x](https://www.ridgerun.com/developer/wiki/index.php/Gstreamer_pipelines_for_DM816x_and_DM814x#Decoding:_Video_.28H264.29_.2B_Audio_.28AAC.29_1080.4030fps)
 
 
+# Draft pages
+* [[ DM8148-Z3 MACHINE ]]
+* [[Mistral DM8148 EVM]] will be available soon;
