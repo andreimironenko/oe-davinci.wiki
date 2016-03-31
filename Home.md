@@ -130,3 +130,4 @@ Please refer for the machine specific section for details.
 # Draft pages
 * [[ DM8148-Z3 MACHINE ]]
 * [[Mistral DM8148 EVM]] will be available soon;
+* [[Linux FAQs]] 
