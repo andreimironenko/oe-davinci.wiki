@@ -58,7 +58,7 @@ git clone git://github.com/andreimironenko/oe-davinci.git
 Make symlinks for bb-get tool and URLs configurations
 ```
 cd oe-davinci
-ln -sf utils/bb-get.sh bb-get.s
+ln -sf utils/bb-get.sh bb-get
 ln -sf utils/devurls.conf
 ln -sf utils/oedevurls.conf
 ln -sf utils/oeurls.conf
