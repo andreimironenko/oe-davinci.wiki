@@ -74,7 +74,7 @@ git ls-remote git://github.com/andreimironenko/gstplayer.git
 ```
 It will show some available releases. In my case the latest one is r04, so to get all software for this release
 ```
-bb-get install -r r04 gstplayer
+./bb-get install -r r04 gstplayer
 ```
 As I mentioned before it will take sometime. 
 
