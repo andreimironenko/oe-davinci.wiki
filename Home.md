@@ -88,7 +88,7 @@ start the build
 ```
 bb -f -p gstplayer -m dm814x-z3
 ```
-where **-f** indicates that this is a release build, **-p** defines a product, **-m** machine. In this case I'm building **gstplayer** product for **dm814x-z3** machine.
+where **-f** indicates that this is a released/freezed build, **-p** defines a product, **-m** machine. In this case I'm building **gstplayer** product for **dm814x-z3** machine.
 
 
 # Creating machine specific images
