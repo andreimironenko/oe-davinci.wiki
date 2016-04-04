@@ -103,6 +103,7 @@ Please refer for the machine specific section for details.
 
 ## Supported machines
 * [[Z3 DM8148]]
+* [[DM8148 EVM]] will be available soon;
 * [[DM365 EVM]] will be available soon;
 
 
