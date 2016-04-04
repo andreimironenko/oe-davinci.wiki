@@ -86,9 +86,9 @@ source arago/setenv
 ```
 start the build
 ```
-bb -r -p gstplayer -m dm814x-z3
+bb -f -p gstplayer -m dm814x-z3
 ```
-where **-r** indicates that this is a release build, **-p** defines a product, **-m** machine. In this case I'm building **gstplayer** product for **dm814x-z3** machine.
+where **-f** indicates that this is a release build, **-p** defines a product, **-m** machine. In this case I'm building **gstplayer** product for **dm814x-z3** machine.
 
 
 # Creating machine specific images
