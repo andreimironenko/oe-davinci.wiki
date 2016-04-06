@@ -11,6 +11,7 @@ OpenEmbedded uses a task automation tool called BitBake to organize and execute 
 * Texas Instrument for developing and releasing initial version of Arago OE project;
 * Texas Instrument for excellent support of open source community;
 * Hanover Displays Ltd for letting publish my work on Arago OE for Davinci;
+* Z3 Technologies for providing u-boot and linux port and helping with setting up this project;
 
 
 # Installation
