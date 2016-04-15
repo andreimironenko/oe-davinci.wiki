@@ -466,22 +466,6 @@ A simple Windows client can be download from [http://svolli.org/software/asuc he
 
 If you decide to install '''fbida''' (JPEG viewer) then you need to install this package '''ttf-dejavu-sans-mono''' with required fonts.
 
-== Z3 contacts ==
-
-Cameron Hill, Customer Support
-
-cameronhill@z3technology.com
-
-Aaron Caldwell, CEO
-
-aaroncaldwell@z3technology.com
-
-Z3 Technology
-100 N. 8th Street Ste 250
-Lincoln NE USA 68508-1369
-+1.402.323.0702
-
-
 = Z3 hardware =
 
 == I2C devices ==
